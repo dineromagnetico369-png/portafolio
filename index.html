@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Futurista</title>
+    <style>
+        /* Carga de la fuente personalizada "dfrc" */
+        @font-face {
+            font-family: 'sixty';
+            src: url('fonts/sixty.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+            font-display: swap;
+        }
+        /* Aplicar la fuente a todo el contenido textual relevante */
+        body,
+        .btn,
+        .nav-link,
+        .section-title,
+        .section-subtitle,
+        .hero-title,
+        .hero-subtitle,
+        .pricing-title,
+        .feature-name,
+        .card-content h3,
+        .card-content p,
+        .tags .tag,
+        .skill-header h3,
+        .percentage,
+        .plan-comparison h3,
+        .comparison-subtitle,
+        .footer p,
+        .currency-btn,
+        .tab-btn {
+            font-family: 'dfrc', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="background">
+        <div class="gradient-bg"></div>
+        <div class="pattern-bg"></div>
+        <div class="floating-elements">
+            <div class="floating-element element-1"></div>
+            <div class="floating-element element-2"></div>
+            <div class="floating-element element-3"></div>
+            <div class="floating-element element-4"></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <i class="fas fa-rocket"></i>
+                    <span>DFRC OFICIAL</span>
+                </div>
+                <div class="nav-menu">
+                    <a href="#hero" class="nav-link active" data-section="hero">Inicio</a>
+                    <a href="#portfolio" class="nav-link" data-section="portfolio">Portafolio</a>
+                    <a href="#skills" class="nav-link" data-section="skills">Habilidades</a>
+                    <a href="#pricing" class="nav-link" data-section="pricing">Precios</a>
+                    <a href="#contact" class="nav-link" data-section="contact">Contacto</a>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-slider">
+            <div class="slider-container">
+                <div class="slide active">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="morado1.png" alt="Futuristic Design 1">
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="morado2.png" alt="Technology 2">
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="morado3.png" alt="Innovation 3">
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="morado4.png" alt="Digital 4">
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content">
+                        <div class="slide-image">
+                            <img src="morado3.png" alt="Future 5">
+                        </div>
+                        <div class="slide-overlay"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev-btn" aria-label="Previous slide">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-btn" aria-label="Next slide">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            <div class="slider-indicators">
+                <button class="indicator active" data-slide="0" aria-label="Go to slide 1"></button>
+                <button class="indicator" data-slide="1" aria-label="Go to slide 2"></button>
+                <button class="indicator" data-slide="2" aria-label="Go to slide 3"></button>
+                <button class="indicator" data-slide="3" aria-label="Go to slide 4"></button>
+                <button class="indicator" data-slide="4" aria-label="Go to slide 5"></button>
+            </div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-icon">
+                <i class="fas fa-bullseye"></i>
+            </div>
+            <h1 class="hero-title">BIENVENIDOS</h1>
+            <p class="hero-subtitle">CREAMOS LOS MEJORES SITIOS WEB DEL MERCADO<br> PARA SU AMADO NEGOCIO</p>
+            <div class="hero-buttons">
+                <a href="#portfolio" class="btn btn-primary">Ver Proyectos</a>
+                <a href="#contact" class="btn btn-secondary">Contactarme</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Portafolio</h2>
+                <p class="section-subtitle">Proyectos realizados con la mejor tecnología de la época...</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="card-image"><img src="kios.png" width="150" height="150"></div>
+                    <div class="card-content">
+                        <h3>Plataforma KIOS</h3>
+                        <p>Plataforma con diseño futurista</p>
+                        <div class="tags"><span class="tag">JS</span><span class="tag">HTML5</span><span class="tag">CSS</span></div>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="card-image"><img src="caballanos.png" width="150" height="150"></div>
+                    <div class="card-content">
+                        <h3>Plataforma Caballanos</h3>
+                        <p>Web informativa para mostrar sus productos a los clientes</p>
+                        <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span></div>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="card-image"><img src="banco.png" width="150" height="150"></div>
+                    <div class="card-content">
+                        <h3>Plataforma Bancaria</h3>
+                        <p>Plataforma bancaria desarrollada con la mejor seguridad del mercado.</p>
+                        <div class="tags"><span class="tag">Mobile</span><span class="tag">React Native</span><span class="tag">Design</span></div>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="card-image"><img src="rememora.png" width="150" height="150"></div>
+                    <div class="card-content">
+                        <h3>Plataforma E-commerce</h3>
+                        <p>Tienda en línea para venta de productos físicos.</p>
+                        <div class="tags"><span class="tag">HTML5</span><span class="tag">WordPress</span><span class="tag">PHP</span></div>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="card-image"><img src="morado1.png" width="350" height="150"></div>
+                    <div class="card-content">
+                        <h3>PROXIMAMENTE</h3>
+                        <p>PROXIMAMENTE</p>
+                        <div class="tags"><span class="tag">Analytics</span><span class="tag">D3.js</span><span class="tag">WebSocket</span></div>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="card-image"><img src="morado1.png" width="350" height="150"></div>
+                    <div class="card-content">
+                        <h3>PROXIMAMENTE</h3>
+                        <p>PROXIMAMENTE</p>
+                        <div class="tags"><span class="tag">AI</span><span class="tag">Chat</span><span class="tag">Machine Learning</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Habilidades</h2>
+                <p class="section-subtitle">Tecnologías y competencias que definen mi trabajo</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-header"><i class="fas fa-code"></i><h3>React/Next.js</h3></div>
+                    <div class="skill-progress">
+                        <div class="progress-info"><span>Nivel</span><span class="percentage">95%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-level="95"></div></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header"><i class="fas fa-palette"></i><h3>UI/UX Design</h3></div>
+                    <div class="skill-progress">
+                        <div class="progress-info"><span>Nivel</span><span class="percentage">90%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-level="90"></div></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header"><i class="fas fa-mobile-alt"></i><h3>Mobile Development</h3></div>
+                    <div class="skill-progress">
+                        <div class="progress-info"><span>Nivel</span><span class="percentage">85%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-level="85"></div></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header"><i class="fas fa-globe"></i><h3>PHP</h3></div>
+                    <div class="skill-progress">
+                        <div class="progress-info"><span>Nivel</span><span class="percentage">92%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-level="92"></div></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header"><i class="fas fa-sparkles"></i><h3>Animation</h3></div>
+                    <div class="skill-progress">
+                        <div class="progress-info"><span>Nivel</span><span class="percentage">88%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-level="88"></div></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header"><i class="fas fa-bolt"></i><h3>SQL</h3></div>
+                    <div class="skill-progress">
+                        <div class="progress-info"><span>Nivel</span><span class="percentage">87%</span></div>
+                        <div class="progress-bar"><div class="progress-fill" data-level="87"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">PLANES Y CARACTERÍSTICAS</h2>
+                <p class="section-subtitle">Elige el plan perfecto para llevar tus proyectos al siguiente nivel</p>
+            </div>
+            <div class="currency-selector">
+                <span>Moneda:</span>
+                <div class="currency-options">
+                    <button class="currency-btn active" data-currency="USD">USD</button>
+                    <button class="currency-btn" data-currency="EUR">EUR</button>
+                    <button class="currency-btn" data-currency="MXN">MXN</button>
+                </div>
+            </div>
+            
+            <!-- Contenido CARACTERÍSTICA 2 aquí -->
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-icon"><i class="fas fa-leaf"></i></div>
+                        <h3 class="pricing-title">Startup</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount" data-usd="49" data-eur="42" data-mxn="929">49</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul class="features-list">
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>10 proyectos</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>50 GB almacenamiento</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>Soporte por chat</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>Dashboard básico</span></li>
+                            <li class="feature-item disabled"><i class="fas fa-times"></i> <span>API</span></li>
+                        </ul>
+                    </div>
+                    <div class="pricing-action"><button class="btn btn-secondary">Empezar</button></div>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="pricing-badge"><span>Recomendado</span></div>
+                    <div class="pricing-header">
+                        <div class="pricing-icon"><i class="fas fa-bolt"></i></div>
+                        <h3 class="pricing-title">Growth</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount" data-usd="99" data-eur="85" data-mxn="1879">99</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul class="features-list">
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>Proyectos ilimitados</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>200 GB almacenamiento</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>Soporte rápido</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>Analytics avanzado</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>API + Webhooks</span></li>
+                        </ul>
+                    </div>
+                    <div class="pricing-action"><button class="btn btn-primary">Empezar Ahora</button></div>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <div class="pricing-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3 class="pricing-title">Premium</h3>
+                        <div class="pricing-price">
+                            <span class="currency">$</span>
+                            <span class="amount" data-usd="199" data-eur="175" data-mxn="3799">199</span>
+                            <span class="period">/mes</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <ul class="features-list">
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>Todos los proyectos</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>Almacenamiento ilimitado</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>Soporte VIP 24/7</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>Personalización total</span></li>
+                            <li class="feature-item"><i class="fas fa-check"></i> <span>Integraciones premium</span></li>
+                        </ul>
+                    </div>
+                    <div class="pricing-action"><button class="btn btn-secondary">Solicitar</button></div>
+                </div>
+            </div>
+            <div class="plan-comparison">
+                <h3>Comparador de Planes - Servicios Avanzados</h3>
+                <p class="comparison-subtitle">Ideal para empresas que necesitan crecimiento y automatización</p>
+                <div class="comparison-wrapper">
+                    <div class="comparison-table">
+                        <div class="comparison-header">
+                            <div class="feature-name">Características</div>
+                            <div class="plan-name">Startup</div>
+                            <div class="plan-name featured">Growth</div>
+                            <div class="plan-name">Premium</div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="feature-name">Proyectos</div>
+                            <div class="plan-feature">
+                                <span>10</span><span>Ilimitados</span><span>Ilimitados</span>
+                            </div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="feature-name">Almacenamiento</div>
+                            <div class="plan-feature">
+                                <span>50 GB</span><span>200 GB</span><span>Ilimitado</span>
+                            </div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="feature-name">Soporte</div>
+                            <div class="plan-feature">
+                                <span>Chat</span><span>Rápido</span><span>VIP 24/7</span>
+                            </div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="feature-name">API + Webhooks</div>
+                            <div class="plan-feature">
+                                <span><i class="fas fa-times"></i></span><span><i class="fas fa-check"></i></span><span><i class="fas fa-check"></i></span>
+                            </div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="feature-name">Analytics</div>
+                            <div class="plan-feature">
+                                <span>Dashboard</span><span>Avanzado</span><span>Personalizado</span>
+                            </div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="feature-name">E-commerce</div>
+                            <div class="plan-feature">
+                                <span><i class="fas fa-times"></i></span><span><i class="fas fa-check"></i></span><span><i class="fas fa-check"></i></span>
+                            </div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="feature-name">Multi-idioma</div>
+                            <div class="plan-feature">
+                                <span><i class="fas fa-times"></i></span><span><i class="fas fa-times"></i></span><span><i class="fas fa-check"></i></span>
+                            </div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="feature-name">Integración CRM</div>
+                            <div class="plan-feature">
+                                <span><i class="fas fa-times"></i></span><span>Básica</span><span>Completa</span>
+                            </div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="feature-name">SEO Avanzado</div>
+                            <div class="plan-feature">
+                                <span><i class="fas fa-times"></i></span><span><i class="fas fa-check"></i></span><span><i class="fas fa-check"></i></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contacto</h2>
+                <p class="section-subtitle">Trabajemos juntos para crear algo extraordinario</p>
+            </div>
+            <div class="contact-iframe-container">
+                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdZ3lQ3y5Hl9YQ6R8wzJ5j7X6K4L3M2N1O9P5Q7R4T2W8U/viewform?embedded=true" width="100%" height="800px" frameborder="0" marginheight="0" marginwidth="0">Cargando formulario…</iframe>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 | 13 | 09 DFRC OFICIAL. Diseñado Con ❤️ Por Diego Rangel Calderón</p>
+        </div>
+    </footer>
+
+    <!-- Scroll Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Volver arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
